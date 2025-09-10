@@ -1,0 +1,10 @@
+monitoring-dashboard/
+├── backend/
+│   ├── src/main.rs
+│   ├── Cargo.toml
+│   └── .gitignore
+├── frontend/
+│   ├── package.json
+│   ├── vite.config.js
+│   └── src/App.jsx
+├── README.md
