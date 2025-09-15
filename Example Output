@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "services": {
+    "auth-service": "healthy",
+    "docker-sandbox": "healthy",
+    "logging-service": "healthy"
+  }
+}
